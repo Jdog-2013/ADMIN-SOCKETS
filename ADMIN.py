@@ -22,31 +22,31 @@ while True:
     script = input("Please enter the script you would like to run: ").lower()
 
     if script == "leaderboard":
-        runscript(script)
+        runscript(leaderboard)
         print(f"Running {script}")
 
     elif script == "banserv":
-        runscript(script)
+        runscript(banserv)
         print(f"Running {script}")
 
     elif script == "chatclient":
-        runscript(script)
+        runscript(chatclient)
         print(f"Running {script}")
 
     elif script == "chatserv":
-        runscript(script)
+        runscript(chatserv)
         print(f"Running {script}")
 
     elif script == "packetthread":
-        runscript(script)
+        runscript(packetthread)
         print(f"Running {script}")
 
     elif script == "portscanner":
-        runscript(script)
+        runscript(portscanner)
         print(f"Running {script}")
 
     elif script == "creepcatcher":
-        runscript(script)
+        runscript(creepcatcher)
         print(f"Running {script}")
 
     else:
